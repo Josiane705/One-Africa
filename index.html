@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Africa Digital | Empowering Africa Through Tech</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --brand-orange: #9d7431;
+            --brand-blue: #293750;
+            --brand-dark: #0e0e0e;
+        }
+        html { scroll-behavior: smooth; }
+        .bg-brand-orange { background-color: var(--brand-orange); }
+        .text-brand-orange { color: var(--brand-orange); }
+        .bg-brand-blue { background-color: var(--brand-blue); }
+        .text-brand-blue { color: var(--brand-blue); }
+        .bg-brand-dark { background-color: var(--brand-dark); }
+        .border-brand-orange { border-color: var(--brand-orange); }
+        .hover-lift:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-white text-gray-800 font-sans">
+
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <img src="./images/One Digital Africa/logo-light-transparent.png" alt="One Africa Digital" class="h-10 md:h-12 w-auto">
+            </div>
+            
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#about" class="hover:text-brand-orange transition">About</a>
+                <a href="#focus-areas" class="hover:text-brand-orange transition">Focus Areas</a>
+                <a href="#contact" class="hover:text-brand-orange transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative h-screen flex items-center bg-brand-dark overflow-hidden">
+        <div class="absolute inset-0 opacity-40 bg-[url('https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&q=80')] bg-cover bg-center"></div>
+        <div class="relative max-w-7xl mx-auto px-6 z-10">
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-tight">
+                Empowering Africa <br>Through <span class="text-brand-orange">Technology</span>
+            </h1>
+            <p class="text-xl text-gray-300 max-w-2xl mb-10 leading-relaxed">
+                One Africa Digital is committed to equipping young Africans with practical digital skills while delivering innovative technology solutions that support organizational growth.
+            </p>
+            <div class="flex flex-wrap gap-4">
+                <a href="#focus-areas" class="bg-brand-orange text-white px-8 py-4 rounded-lg font-bold text-lg hover:scale-105 transition shadow-lg">Explore Programs</a>
+                <a href="https://www.linkedin.com/company/oneafrica-digital/" target="_blank" class="flex items-center gap-2 border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-brand-dark transition">
+                    <i data-lucide="linkedin" class="w-5 h-5"></i> Follow Our Journey
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="focus-areas" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-brand-blue mb-4">Our Focus Areas</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">We work to build a digitally capable generation through education, innovation, and opportunity creation.</p>
+                <div class="w-20 h-1 bg-brand-orange mx-auto mt-6"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover-lift">
+                    <i data-lucide="monitor" class="text-brand-orange mb-4 w-10 h-10"></i>
+                    <h3 class="text-xl font-bold mb-3">Digital & Computer Skills Training</h3>
+                    <p class="text-gray-600 text-sm">Hands-on training that strengthens digital literacy and essential computer skills for the modern economy.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover-lift">
+                    <i data-lucide="briefcase" class="text-brand-orange mb-4 w-10 h-10"></i>
+                    <h3 class="text-xl font-bold mb-3">Internship & Practical Training</h3>
+                    <p class="text-gray-600 text-sm">Bridging the gap between learning and employment through real-world professional development.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover-lift">
+                    <i data-lucide="languages" class="text-brand-orange mb-4 w-10 h-10"></i>
+                    <h3 class="text-xl font-bold mb-3">Language & Professional Development</h3>
+                    <p class="text-gray-600 text-sm">Workplace readiness training designed to prepare youth for international professional environments.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover-lift">
+                    <i data-lucide="users" class="text-brand-orange mb-4 w-10 h-10"></i>
+                    <h3 class="text-xl font-bold mb-3">Leadership & Personal Growth</h3>
+                    <p class="text-gray-600 text-sm">Empowering young leaders with the mindset and soft skills needed to drive change in their communities.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover-lift">
+                    <i data-lucide="code-2" class="text-brand-orange mb-4 w-10 h-10"></i>
+                    <h3 class="text-xl font-bold mb-3">Software & Systems Solutions</h3>
+                    <p class="text-gray-600 text-sm">Designing and implementing custom software tools that improve organizational efficiency and impact.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover-lift">
+                    <i data-lucide="settings" class="text-brand-orange mb-4 w-10 h-10"></i>
+                    <h3 class="text-xl font-bold mb-3">Digital Tools Implementation</h3>
+                    <p class="text-gray-600 text-sm">Partnering with organizations to integrate technology that drives productivity and scalability.</p>
+                </div>
+                <div class="bg-brand-blue p-8 rounded-xl shadow-sm text-white md:col-span-2 lg:col-span-3 hover-lift flex flex-col md:flex-row items-center justify-between">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-2">Youth Empowerment & Employment Creation</h3>
+                        <p class="opacity-80 max-w-2xl">Our ultimate goal: building a future where every young African has the opportunity to thrive in the digital economy.</p>
+                    </div>
+                    <i data-lucide="trending-up" class="text-brand-orange w-16 h-16 mt-4 md:mt-0"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row gap-16 items-center">
+                <div class="md:w-1/2">
+                    <img src="./images/One Digital Africa/inclusion.jpg" alt="Inclusion" class="rounded-2xl shadow-2xl">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-4xl font-bold text-brand-blue mb-6">Committed to Inclusion</h2>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        We believe Africa’s future depends on a digitally capable generation. We are especially committed to ensuring women and underserved communities have access to opportunities in the digital economy.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3 font-medium"><i data-lucide="check-circle" class="text-brand-orange"></i> Women in Tech Focus</li>
+                        <li class="flex items-center gap-3 font-medium"><i data-lucide="check-circle" class="text-brand-orange"></i> Community Impact</li>
+                        <li class="flex items-center gap-3 font-medium"><i data-lucide="check-circle" class="text-brand-orange"></i> Scalable Solutions</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-brand-dark text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-4xl font-bold mb-8 italic">Let's Build the Future Together.</h2>
+                    <div class="space-y-8">
+                        <div class="flex items-start gap-4">
+                            <div class="p-3 bg-brand-orange/20 rounded-lg text-brand-orange"><i data-lucide="map-pin"></i></div>
+                            <div>
+                                <p class="font-bold">Visit Us</p>
+                                <p class="text-gray-400">Norrsken House, 1 KN 78 St, Kigali, Rwanda</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="p-3 bg-brand-orange/20 rounded-lg text-brand-orange"><i data-lucide="phone"></i></div>
+                            <div>
+                                <p class="font-bold">Call Us</p>
+                                <p class="text-gray-400">0798 668 103</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="p-3 bg-brand-orange/20 rounded-lg text-brand-orange"><i data-lucide="mail"></i></div>
+                            <div>
+                                <p class="font-bold">Email Us</p>
+                                <p class="text-gray-400">oneafricadigital@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl text-gray-800">
+                    <h3 class="text-2xl font-bold mb-6 text-brand-blue">Contact Us</h3>
+                    <form action="#" class="space-y-4">
+                        <input type="text" placeholder="Full Name" class="w-full px-4 py-3 bg-gray-50 rounded-lg border focus:border-brand-orange outline-none">
+                        <input type="email" placeholder="Email Address" class="w-full px-4 py-3 bg-gray-50 rounded-lg border focus:border-brand-orange outline-none">
+                        <textarea placeholder="How can we help?" rows="4" class="w-full px-4 py-3 bg-gray-50 rounded-lg border focus:border-brand-orange outline-none"></textarea>
+                        <button class="w-full bg-brand-orange text-white font-bold py-4 rounded-lg hover:bg-brand-blue transition duration-300">Submit Application</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-brand-dark border-t border-gray-800 py-12 text-center text-gray-500">
+        <div class="flex justify-center space-x-6 mb-6 text-gray-400">
+            <a href="https://www.linkedin.com/company/oneafrica-digital/" target="_blank" class="hover:text-brand-orange"><i data-lucide="linkedin"></i></a>
+            <a href="https://www.instagram.com/techriserwanda/" target="_blank" class="hover:text-brand-orange"><i data-lucide="instagram"></i></a>
+        </div>
+        <p>&copy; 2026 One Africa Digital. Operating Mon-Fri 9am-5pm.</p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>                                 
